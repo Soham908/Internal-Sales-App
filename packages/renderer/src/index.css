@@ -1,0 +1,13 @@
+.root-container {
+    padding-left: 9vw;
+    padding-right: 9vw;
+}
+
+
+h1 {
+    font-size: 54px;
+}
+
+html {
+    scroll-behavior: smooth;
+}

@@ -1,0 +1,72 @@
+.brand-section {
+    padding-top: 12vh;
+}
+
+.brand-heading {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.brand-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.brand-column {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  flex: 1;
+}
+
+.brand-preview {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.brand-preview.img-center {
+  width: 40vh;
+  background-color: #e0e0e0;
+}
+
+.brand-card {
+  display: flex;
+  align-items: flex-start;
+  padding-top: 48px;
+}
+
+.brand-info {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #ccc;
+}
+
+.brand-info h4 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.brand-info p {
+  margin: 0 0 12px;
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.brand-info a {
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+}

@@ -1,13 +1,12 @@
 {
-  "name": "root",
-  "description": "Secure boilerplate for Electron app based on Vite",
+  "name": "zeist-sales-app",
+  "description": "Internal app that is going to be used by our sales team.",
   "version": "3.1.0",
   "private": true,
   "type": "module",
   "author": {
-    "email": "kozackunisoft@gmail.com",
-    "name": "Alex Kozack",
-    "url": "https://kozack.me"
+    "email": "soham@zeistinteractive.com",
+    "name": "Soham Zeist"
   },
   "main": "packages/entry-point.mjs",
   "workspaces": [
